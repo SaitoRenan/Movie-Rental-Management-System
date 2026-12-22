@@ -2,6 +2,11 @@
 
 A console-based C# project developed as an object-oriented programming exercise.
 
+This repository has two versions of the same system:
+
+- The console application described below.
+- A [REST API](api/README.md) with a database, validation and tests, built with FastAPI.
+
 ## Features
 
 - Register a customer and residential address.
