@@ -116,7 +116,7 @@ namespace ProvaPOO
             Console.Write("Diga o salário: ");
             atendente.Salario = decimal.Parse(Console.ReadLine());
 
-            Console.Write("Diga a idade: ");
+            Console.Write("Diga a cidade: ");
             endereco.Cidade = Console.ReadLine();
 
             Console.Write("Diga o bairro: ");
@@ -169,7 +169,7 @@ namespace ProvaPOO
             locacao = new Locacao();
             Console.WriteLine($"'informações:");
             Console.WriteLine($"Cliente: {cliente.NomeCompleto}");
-            Console.WriteLine($"Filme: {cliente.NomeCompleto}");
+            Console.WriteLine($"Filme: {filme.Titulo}");
 
             Console.Write("Diga a data da locação: ");
             locacao.DataLocacao = DateTime.Parse(Console.ReadLine());
