@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="web/Locadora.Web.csproj" />
+  <Project Path="testes/Locadora.Testes.csproj" />
+  <Project Path="console/ProvaPOO.csproj" />
+</Solution>
