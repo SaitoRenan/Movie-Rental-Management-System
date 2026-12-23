@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Locadora</title>
+    <meta name="description" content="Filmes, locações, devoluções e multas de uma locadora.">
+    <link rel="icon" href="icone.svg">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+    <a class="marca" href="#filmes">Locadora</a>
+    <nav aria-label="Principal">
+        <a href="#filmes">Filmes</a>
+        <a href="#locacoes" data-entrou hidden>Locações</a>
+        <a href="#clientes" data-entrou hidden>Clientes</a>
+        <a href="#atendentes" data-entrou hidden>Atendentes</a>
+        <a href="#painel" data-entrou hidden>Painel</a>
+    </nav>
+    <div id="conta"></div>
+</header>
+
+<!-- O JavaScript desenha cada tela aqui dentro -->
+<main id="tela"><p>Abrindo…</p></main>
+
+<!-- Uma janela só, usada por todos os formulários -->
+<dialog id="janela"></dialog>
+<div id="aviso" role="status"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
